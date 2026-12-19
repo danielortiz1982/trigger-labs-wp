@@ -174,7 +174,7 @@
         <nav class="navbar">
             <div class="container navbar-content">
                 <a href="https://triggerlabs.io/" class="logo">
-                    <svg viewBox="0 0 80 80" width="32" height="32">
+                    <!-- <svg viewBox="0 0 80 80" width="32" height="32">
                         <circle cx="40" cy="40" r="35" fill="none" stroke="#042729" stroke-width="2" stroke-dasharray="4 4" opacity="0.2" />
                         <circle cx="40" cy="40" r="20" fill="none" stroke="#042729" stroke-width="2" stroke-dasharray="2 4" opacity="0.3" />
                         <circle cx="40" cy="40" r="8" fill="#FF4801" />
@@ -182,7 +182,7 @@
                         <circle cx="75" cy="40" r="4" fill="#042729" />
                         <circle cx="26" cy="54" r="6" fill="#FF4801" />
                         <line x1="40" y1="40" x2="26" y2="54" stroke="#FF4801" stroke-width="2" />
-                    </svg>
+                    </svg> -->
                     <span>trigger<span class="logo-bold">_labs</span></span>
                 </a>
                 
